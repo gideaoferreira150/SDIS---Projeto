@@ -1,0 +1,67 @@
+1764124175: mosquitto version 2.0.22 starting
+1764124175: Config loaded from /mosquitto/config/mosquitto.conf.
+1764124175: Opening ipv4 listen socket on port 1883.
+1764124175: Opening ipv6 listen socket on port 1883.
+1764124175: mosquitto version 2.0.22 running
+1764125850: mosquitto version 2.0.22 starting
+1764125850: Config loaded from /mosquitto/config/mosquitto.conf.
+1764125850: Opening ipv4 listen socket on port 1883.
+1764125850: Opening ipv6 listen socket on port 1883.
+1764125850: mosquitto version 2.0.22 running
+1764125852: New connection from 172.21.0.3:35257 on port 1883.
+1764125852: New client connected from 172.21.0.3:35257 as auto-F59B22FD-C18F-1A05-302B-4C8E0F97A4CF (p2, c1, k60).
+1764125852: New connection from 172.21.0.5:35665 on port 1883.
+1764125852: New client connected from 172.21.0.5:35665 as auto-082D1F78-E87A-B267-8D18-B3FA751D40E0 (p2, c1, k60).
+1764125852: New connection from 172.21.0.4:50315 on port 1883.
+1764125852: New client connected from 172.21.0.4:50315 as auto-5C22BD96-A95F-3620-59A0-E30A84559D32 (p2, c1, k60).
+1764125862: Client auto-082D1F78-E87A-B267-8D18-B3FA751D40E0 closed its connection.
+1764125942: Client auto-F59B22FD-C18F-1A05-302B-4C8E0F97A4CF has exceeded timeout, disconnecting.
+1764125943: Client auto-5C22BD96-A95F-3620-59A0-E30A84559D32 has exceeded timeout, disconnecting.
+1764126133: mosquitto version 2.0.22 terminating
+1764126133: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764126173: mosquitto version 2.0.22 starting
+1764126173: Config loaded from /mosquitto/config/mosquitto.conf.
+1764126173: Opening ipv4 listen socket on port 1883.
+1764126173: Opening ipv6 listen socket on port 1883.
+1764126173: mosquitto version 2.0.22 running
+1764126174: New connection from 172.21.0.4:39081 on port 1883.
+1764126174: New client connected from 172.21.0.4:39081 as auto-25E0F37C-1691-7DD0-59ED-D7D039D442CB (p2, c1, k60).
+1764126174: New connection from 172.21.0.3:57607 on port 1883.
+1764126174: New client connected from 172.21.0.3:57607 as auto-96C6FC8B-9E31-7DF4-CA51-6A6C4C8F0030 (p2, c1, k60).
+1764126265: Client auto-25E0F37C-1691-7DD0-59ED-D7D039D442CB has exceeded timeout, disconnecting.
+1764126265: Client auto-96C6FC8B-9E31-7DF4-CA51-6A6C4C8F0030 has exceeded timeout, disconnecting.
+1764126304: mosquitto version 2.0.22 terminating
+1764126304: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764126355: mosquitto version 2.0.22 starting
+1764126355: Config loaded from /mosquitto/config/mosquitto.conf.
+1764126355: Opening ipv4 listen socket on port 1883.
+1764126355: Opening ipv6 listen socket on port 1883.
+1764126355: mosquitto version 2.0.22 running
+1764126357: New connection from 172.21.0.4:59281 on port 1883.
+1764126357: New client connected from 172.21.0.4:59281 as auto-8688AB6D-F0FF-99B9-B2E3-9588F4DDED05 (p2, c1, k60).
+1764126357: New connection from 172.21.0.3:49287 on port 1883.
+1764126357: New client connected from 172.21.0.3:49287 as auto-76CD5623-B5C0-4B6A-BB8D-E1282C911A54 (p2, c1, k60).
+1764126358: New connection from 172.21.0.5:53417 on port 1883.
+1764126358: New client connected from 172.21.0.5:53417 as auto-3B1FFD0C-7D08-E9DF-2B05-D9EB65BBAC37 (p2, c1, k60).
+1764126365: Client auto-3B1FFD0C-7D08-E9DF-2B05-D9EB65BBAC37 closed its connection.
+1764126449: Client auto-76CD5623-B5C0-4B6A-BB8D-E1282C911A54 has exceeded timeout, disconnecting.
+1764126449: Client auto-8688AB6D-F0FF-99B9-B2E3-9588F4DDED05 has exceeded timeout, disconnecting.
+1764127291: mosquitto version 2.0.22 terminating
+1764127291: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764127321: mosquitto version 2.0.22 starting
+1764127321: Config loaded from /mosquitto/config/mosquitto.conf.
+1764127321: Opening ipv4 listen socket on port 1883.
+1764127321: Opening ipv6 listen socket on port 1883.
+1764127321: mosquitto version 2.0.22 running
+1764127323: New connection from 172.21.0.3:59849 on port 1883.
+1764127323: New client connected from 172.21.0.3:59849 as auto-7BC15D91-0058-7876-BEBE-FA332699EF24 (p2, c1, k60).
+1764127324: New connection from 172.21.0.4:41869 on port 1883.
+1764127324: New client connected from 172.21.0.4:41869 as auto-55C333AA-C79E-7B42-497E-23E0D6C176E3 (p2, c1, k60).
+1764127324: New connection from 172.21.0.5:41751 on port 1883.
+1764127324: New client connected from 172.21.0.5:41751 as auto-4E34DAAE-E819-C423-CBB2-84671A03CAC9 (p2, c1, k60).
+1764127329: Client auto-4E34DAAE-E819-C423-CBB2-84671A03CAC9 disconnected.
+1764127414: Client auto-7BC15D91-0058-7876-BEBE-FA332699EF24 has exceeded timeout, disconnecting.
+1764127414: Client auto-55C333AA-C79E-7B42-497E-23E0D6C176E3 has exceeded timeout, disconnecting.
+1764129121: Saving in-memory database to /mosquitto/data//mosquitto.db.
+1764129496: mosquitto version 2.0.22 terminating
+1764129496: Saving in-memory database to /mosquitto/data//mosquitto.db.
